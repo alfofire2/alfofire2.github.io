@@ -25,25 +25,18 @@ const PRODIGEEK = {
     // Un blocco può avere la sua nota (per esempio nota: 'Riscatto limitato'), che compare prima di quella delle date.
     // I blocchi, nell'ordine in cui compaiono in homepage (i titoli delle sezioni sono in index.html).
     coupons: {
-        // Coupon Black Friday PRODIGEEK (in homepage la prima sezione)
+        // Coupon Prodigeek (in homepage la prima sezione)
         prodigeek: {
             valuta: '€',
             nota: 'Riscatto limitato',
             codici: [
-                { code: 'PRODIGEEK03', discount: 3,    min: 18, al: '2026-12-03' },
-                { code: 'PRODIGEEK05', discount: 5,    min: 37, al: '2026-12-03' },
-                { code: 'PRODIGEEK13', discount: 13,   min: 79, al: '2026-12-03' },
-                { code: 'PRODIGEEK20', discount: 20,   min: 125, al: '2026-12-03' },
-                { code: 'PRODIGEEK40', discount: 40,   min: 245, al: '2026-12-03' },
-                { code: 'PRODIGEEK55', discount: 55,   min: 335, al: '2026-12-03' },
-                { code: 'PRODIGEEK70', discount: 70,   min: 435, al: '2026-12-03' },
                 { code: '',           discount: 0,    min: 0 },
                 { code: '',           discount: 0,    min: 0 },
                 { code: '',           discount: 0,    min: 0 },
             ]
         },
 
-        // Coupon generici ITCS e AEIT
+        // Coupon Sconto AliExpress
         generici: {
             valuta: '€',
             nota: 'Riscatto limitato',
@@ -65,7 +58,7 @@ const PRODIGEEK = {
             ]
         },
 
-        // Coupon standard PRODIGEEK
+        // Coupon Standard Prodigeek
         standardProdigeek: {
             valuta: '€',
             nota: 'Riscatto limitato',
@@ -88,8 +81,6 @@ const PRODIGEEK = {
         altriEsclusiviProdigeek: {
             valuta: '€',
             codici: [
-                { code: 'IFP7LBUM',   discount: 3,    min: 18, al: '2026-12-03' },
-                { code: 'IFP7LBUM',   discount: 6,    min: 18, al: '2026-12-03', nuoviClienti: true, nota: 'Solo per i nuovi clienti' },
                 { code: '',           discount: 0,    min: 0 },
                 { code: '',           discount: 0,    min: 0 },
                 { code: '',           discount: 0,    min: 0 },
@@ -100,12 +91,6 @@ const PRODIGEEK = {
         esclusiviProdigeek: {
             valuta: '€',
             codici: [
-                { code: 'IFP2BMWI',   discount: 8,    min: 45, al: '2026-12-03' },
-                { code: 'IFPEIENH',   discount: 13,   min: 79, al: '2026-12-03' },
-                { code: 'IFP59VVR',   discount: 24,   min: 139, al: '2026-12-03' },
-                { code: 'IFPRAKLK',   discount: 40,   min: 229, al: '2026-12-03' },
-                { code: 'IFPAMNLD',   discount: 60,   min: 349, al: '2026-12-03' },
-                { code: 'IFPZVTEV',   discount: 80,   min: 469, al: '2026-12-03' },
                 { code: '',           discount: 0,    min: 0 },
                 { code: '',           discount: 0,    min: 0 },
                 { code: '',           discount: 0,    min: 0 },

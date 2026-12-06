@@ -23,9 +23,9 @@ I coupon sono divisi in cinque blocchi, uno per sezione della homepage. I titoli
 
 | Blocco in `config.js` | Sezione in homepage |
 |---|---|
-| `prodigeek` | Coupon Black Friday PRODIGEEK |
-| `generici` | Coupon Black Friday ITBF |
-| `standardProdigeek` | Coupon Black Friday BFIT |
+| `prodigeek` | Coupon Prodigeek |
+| `generici` | Coupon Sconto AliExpress |
+| `standardProdigeek` | Coupon Standard Prodigeek |
 | `altriEsclusiviProdigeek` | Coupon Nuovi Clienti |
 | `esclusiviProdigeek` | Coupon Esclusivi Prodigeek |
 
@@ -65,7 +65,7 @@ Cosa fare:
 anteprimaGiorni: 7,
 ```
 
-I coupon (e le soglie dello sconto PayPal) che partono entro `anteprimaGiorni` giorni si vedono già prima, in homepage e nel calcolatore, con una riga come "⏳ Dal 19 novembre". Il calcolatore li conta già e dice da quando valgono ("ITBF20: dal 19 novembre"). Il giorno in cui partono la riga sparisce da sola. All'estensione del browser arrivano solo da quel giorno, e nei dati per i motori di ricerca ci sono solo quelli già validi. Con `anteprimaGiorni: 0` non c'è anteprima.
+I coupon (e le soglie dello sconto PayPal) che partono entro `anteprimaGiorni` giorni si vedono già prima, in homepage e nel calcolatore, con una riga come "⏳ Dal 15 aprile". Il calcolatore li conta già e dice da quando valgono ("ESEMPIO20: dal 15 aprile"). Il giorno in cui partono la riga sparisce da sola. All'estensione del browser arrivano solo da quel giorno, e nei dati per i motori di ricerca ci sono solo quelli già validi. Con `anteprimaGiorni: 0` non c'è anteprima.
 
 I coupon compaiono nell'ordine in cui sono scritti. In homepage si possono anche ordinare per convenienza con il pulsante apposito.
 
