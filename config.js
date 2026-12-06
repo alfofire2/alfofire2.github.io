@@ -43,36 +43,40 @@ const PRODIGEEK = {
             ]
         },
 
-        // Coupon Black Friday ITBF
+        // Coupon generici ITCS e AEIT
         generici: {
             valuta: '€',
             nota: 'Riscatto limitato',
             codici: [
-                { code: 'ITBF03',     discount: 3,    min: 18, al: '2026-12-03' },
-                { code: 'ITBF05',     discount: 5,    min: 37, al: '2026-12-03' },
-                { code: 'ITBF13',     discount: 13,   min: 79, al: '2026-12-03' },
-                { code: 'ITBF20',     discount: 20,   min: 125, al: '2026-12-03' },
-                { code: 'ITBF40',     discount: 40,   min: 245, al: '2026-12-03' },
-                { code: 'ITBF55',     discount: 55,   min: 335, al: '2026-12-03' },
-                { code: 'ITBF70',     discount: 70,   min: 435, al: '2026-12-03' },
-                { code: '',           discount: 0,    min: 0 },
-                { code: '',           discount: 0,    min: 0 },
-                { code: '',           discount: 0,    min: 0 },
+                { code: 'ITCS02', discount: 2, min: 18 },
+                { code: 'AEIT02', discount: 2, min: 18 },
+                { code: 'ITCS05', discount: 5, min: 49 },
+                { code: 'AEIT05', discount: 5, min: 49 },
+                { code: 'ITCS10', discount: 10, min: 89 },
+                { code: 'AEIT10', discount: 10, min: 89 },
+                { code: 'ITCS15', discount: 15, min: 139 },
+                { code: 'AEIT15', discount: 15, min: 139 },
+                { code: 'ITCS25', discount: 25, min: 229 },
+                { code: 'AEIT25', discount: 25, min: 229 },
+                { code: 'ITCS35', discount: 35, min: 329 },
+                { code: 'AEIT35', discount: 35, min: 329 },
+                { code: 'ITCS50', discount: 50, min: 459 },
+                { code: 'AEIT50', discount: 50, min: 459 },
             ]
         },
 
-        // Coupon Black Friday BFIT
+        // Coupon standard PRODIGEEK
         standardProdigeek: {
             valuta: '€',
             nota: 'Riscatto limitato',
             codici: [
-                { code: 'BFIT03',     discount: 3,    min: 18, al: '2026-12-03' },
-                { code: 'BFIT05',     discount: 5,    min: 37, al: '2026-12-03' },
-                { code: 'BFIT13',     discount: 13,   min: 79, al: '2026-12-03' },
-                { code: 'BFIT20',     discount: 20,   min: 125, al: '2026-12-03' },
-                { code: 'BFIT40',     discount: 40,   min: 245, al: '2026-12-03' },
-                { code: 'BFIT55',     discount: 55,   min: 335, al: '2026-12-03' },
-                { code: 'BFIT70',     discount: 70,   min: 435, al: '2026-12-03' },
+                { code: 'PRODIGEEK02', discount: 2, min: 18 },
+                { code: 'PRODIGEEK05', discount: 5, min: 49 },
+                { code: 'PRODIGEEK10', discount: 10, min: 89 },
+                { code: 'PRODIGEEK15', discount: 15, min: 139 },
+                { code: 'PRODIGEEK25', discount: 25, min: 229 },
+                { code: 'PRODIGEEK35', discount: 35, min: 329 },
+                { code: 'PRODIGEEK50', discount: 50, min: 459 },
                 { code: '',           discount: 0,    min: 0 },
                 { code: '',           discount: 0,    min: 0 },
                 { code: '',           discount: 0,    min: 0 },
@@ -140,13 +144,11 @@ const PRODIGEEK = {
     // Senza blocco, o se il blocco non ha coupon validi oggi, valgono le soglie scritte qui sotto, per esempio { min: 99, sconto: 10 }.
     // Anche le soglie possono avere dal e al, come i coupon: fuori da quei giorni non contano.
     pagamento: {
-        nome: 'PayPal',
+        nome: 'Scalapay',
         blocco: '',
         soglie: [
-            // Black Friday: dal 19 novembre al 3 dicembre (primo round il 19, restock di PayPal e codici alle 00:00 del 27)
-            { min: 99,  sconto: 10, al: '2026-12-03' },
-            { min: 159, sconto: 18, al: '2026-12-03' },
-            { min: 239, sconto: 28, al: '2026-12-03' }
+            { min: 99,  sconto: 10 },
+            { min: 199, sconto: 20 }
         ]
     },
 
