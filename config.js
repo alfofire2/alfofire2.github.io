@@ -129,7 +129,7 @@ const PRODIGEEK = {
     // Senza blocco, o se il blocco non ha coupon validi oggi, valgono le soglie scritte qui sotto, per esempio { min: 99, sconto: 10 }.
     // Anche le soglie possono avere dal e al, come i coupon: fuori da quei giorni non contano.
     pagamento: {
-        nome: 'Scalapay',
+        nome: 'Klarna',
         blocco: '',
         soglie: [
             { min: 99,  sconto: 10 },
