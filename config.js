@@ -41,20 +41,16 @@ const PRODIGEEK = {
             valuta: '€',
             nota: 'Riscatto limitato',
             codici: [
-                { code: 'ITCS02', discount: 2, min: 18 },
-                { code: 'AEIT02', discount: 2, min: 18 },
-                { code: 'ITCS05', discount: 5, min: 49 },
-                { code: 'AEIT05', discount: 5, min: 49 },
-                { code: 'ITCS10', discount: 10, min: 89 },
-                { code: 'AEIT10', discount: 10, min: 89 },
-                { code: 'ITCS15', discount: 15, min: 139 },
-                { code: 'AEIT15', discount: 15, min: 139 },
-                { code: 'ITCS25', discount: 25, min: 229 },
-                { code: 'AEIT25', discount: 25, min: 229 },
-                { code: 'ITCS35', discount: 35, min: 329 },
-                { code: 'AEIT35', discount: 35, min: 329 },
-                { code: 'ITCS50', discount: 50, min: 459 },
-                { code: 'AEIT50', discount: 50, min: 459 },
+                { code: 'ITNY02',     discount: 2,   min: 18, dal: '2027-01-01', al: '2027-01-07' },
+                { code: 'ITNY05',     discount: 5,   min: 49, dal: '2027-01-01', al: '2027-01-07' },
+                { code: 'ITNY09',     discount: 9,   min: 89, dal: '2027-01-01', al: '2027-01-07' },
+                { code: 'ITNY15',     discount: 15,  min: 149, dal: '2027-01-01', al: '2027-01-07' },
+                { code: 'ITNY25',     discount: 25,  min: 249, dal: '2027-01-01', al: '2027-01-07' },
+                { code: 'ITNY35',     discount: 35,  min: 349, dal: '2027-01-01', al: '2027-01-07' },
+                { code: 'ITNY50',     discount: 50,  min: 449, dal: '2027-01-01', al: '2027-01-07' },
+                { code: '',           discount: 0,    min: 0 },
+                { code: '',           discount: 0,    min: 0 },
+                { code: '',           discount: 0,    min: 0 },
             ]
         },
 
@@ -63,13 +59,13 @@ const PRODIGEEK = {
             valuta: '€',
             nota: 'Riscatto limitato',
             codici: [
-                { code: 'PRODIGEEK02', discount: 2, min: 18 },
-                { code: 'PRODIGEEK05', discount: 5, min: 49 },
-                { code: 'PRODIGEEK10', discount: 10, min: 89 },
-                { code: 'PRODIGEEK15', discount: 15, min: 139 },
-                { code: 'PRODIGEEK25', discount: 25, min: 229 },
-                { code: 'PRODIGEEK35', discount: 35, min: 329 },
-                { code: 'PRODIGEEK50', discount: 50, min: 459 },
+                { code: '',           discount: 0,    min: 0 },
+                { code: '',           discount: 0,    min: 0 },
+                { code: '',           discount: 0,    min: 0 },
+                { code: '',           discount: 0,    min: 0 },
+                { code: '',           discount: 0,    min: 0 },
+                { code: '',           discount: 0,    min: 0 },
+                { code: '',           discount: 0,    min: 0 },
                 { code: '',           discount: 0,    min: 0 },
                 { code: '',           discount: 0,    min: 0 },
                 { code: '',           discount: 0,    min: 0 },
@@ -129,11 +125,11 @@ const PRODIGEEK = {
     // Senza blocco, o se il blocco non ha coupon validi oggi, valgono le soglie scritte qui sotto, per esempio { min: 99, sconto: 10 }.
     // Anche le soglie possono avere dal e al, come i coupon: fuori da quei giorni non contano.
     pagamento: {
-        nome: 'Klarna',
+        nome: 'PayPal',
         blocco: '',
         soglie: [
-            { min: 99,  sconto: 10 },
-            { min: 199, sconto: 20 }
+            // Giornata delle Spedizioni Locali: parte alle 00:00 dell'1 gennaio
+            { min: 150, sconto: 15, dal: '2027-01-01', al: '2027-01-07' }
         ]
     },
 
