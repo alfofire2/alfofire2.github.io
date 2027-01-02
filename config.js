@@ -127,10 +127,7 @@ const PRODIGEEK = {
     pagamento: {
         nome: 'PayPal',
         blocco: '',
-        soglie: [
-            // Giornata delle Spedizioni Locali: parte alle 00:00 dell'1 gennaio
-            { min: 150, sconto: 15, dal: '2027-01-01', al: '2027-01-07' }
-        ]
+        soglie: []
     },
 
     // Coupon in dollari nel calcolatore: sconto e spesa minima vengono convertiti in euro al cambio del giorno
